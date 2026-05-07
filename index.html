@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Interactive Algorithm Visualizer — watch pathfinding algorithms (Dijkstra, A*, BFS, DFS) and sorting algorithms (Bubble, Merge, Quick Sort) in action." />
+  <title>Algorithm Visualizer | Interactive Pathfinding & Sorting</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/grid.css" />
+  <link rel="stylesheet" href="css/controls.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/sorting.css" />
+</head>
+
+<body>
+  <div id="app">
+    <header id="header"></header>
+
+    <!-- Tab Navigation -->
+    <div class="tab-nav" id="tab-nav">
+      <button class="tab-btn tab-btn--active" data-tab="pathfinding" id="tab-pathfinding">
+        <span class="tab-icon">🧭</span> Pathfinding
+      </button>
+      <button class="tab-btn" data-tab="sorting" id="tab-sorting">
+        <span class="tab-icon">📊</span> Sorting
+      </button>
+    </div>
+
+    <!-- Pathfinding Section -->
+    <div id="pathfinding-section" class="section section--active">
+      <nav id="controls"></nav>
+      <main id="grid-wrapper">
+        <div id="grid-container"></div>
+      </main>
+    </div>
+
+    <!-- Sorting Section -->
+    <div id="sorting-section" class="section">
+    </div>
+
+    <footer id="footer">
+      <span class="footer-text">Algorithm Visualizer-by Annas Khatab</span>
+    </footer>
+  </div>
+  <script type="module" src="js/main.js"></script>
+</body>
+
+
+</html>
